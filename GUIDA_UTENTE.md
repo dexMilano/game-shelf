@@ -207,7 +207,43 @@ Consigli: il modo più semplice è partire da un **export** o dal **modello vuot
 
 - **Immagini**: sono solo link. Il browser le conserva nella sua cache, ma se il sito che le ospita cambia o toglie un'immagine, questa sparisce. L'app non le carica su Firebase.
 - **Importazione automatica da BGG**: è stata nascosta. Si usa invece il campo ID BGG per il collegamento alla pagina.
-- **Dati in comune**: chi apre l'app vede e modifica la stessa collezione. Non c'è un login.
+- **Liste separate**: ogni utente accede con il proprio account Google e vede solo la propria collezione (sezione 12).
 - **Notifiche**: i messaggi (salvato, errore, ecc.) compaiono in alto per qualche secondo.
 - **Versione vecchia sul telefono?** Ricarica la pagina forzando la cache oppure aprila in una scheda anonima.
 - **Firebase offline**: se il pallino è rosso, leggi il messaggio sotto l'intestazione. Spiega la causa probabile, come regole di sicurezza scadute, database non trovato o rete bloccata.
+
+---
+
+## 12. Accesso e liste personali
+
+All'apertura l'app chiede di **accedere con Google**. Ogni utente ha la sua collezione, i suoi preset e i suoi link condivisi: nessuno vede i dati degli altri.
+
+- **Account**: tocca il cerchio con la tua foto (o l'iniziale) nell'intestazione. Trovi nome ed email, **Importa dati dal vecchio archivio** ed **Esci**.
+- **Primo accesso**: se nel vecchio archivio condiviso (prima del login) ci sono giochi e preset, l'app propone di **copiarli nel tuo account**. L'operazione si può ripetere dal menu Account e non duplica nulla.
+- **Sessione**: il browser ricorda l'accesso; con **Esci** torni alla schermata di login.
+
+---
+
+## 13. Condividere la lista in sola lettura
+
+Il pulsante **Condividi** (accanto a Card/Lista) crea un link a una **pagina web statica** con la lista **che stai vedendo in quel momento**, cioè con i filtri e l'ordinamento attivi.
+
+1. Imposta i filtri (per esempio "Solo miei" e "Collaborativi").
+2. Premi **Condividi**, scrivi il titolo della pagina e premi **Genera link**.
+3. **Copia link** e invialo a chi vuoi.
+
+Chi apre il link vede la lista (con cerca per titolo e scelta Card/Lista) senza dover accedere, ma **non può modificare nulla**. Nella pagina **non** compaiono le tue note, i nomi degli amici e i commenti delle partite.
+
+- La pagina è una **fotografia**: non cambia quando modifichi i giochi. Per aggiornarla premi **Aggiorna con la vista attuale** vicino al link: il link resta lo stesso.
+- **Revoca** (in due passaggi) elimina il link: la pagina smette di funzionare.
+- Chiunque abbia il link può vederla, quindi condividilo solo con persone di cui ti fidi.
+
+---
+
+## 14. Configurazione di Firebase (una tantum, per chi gestisce il progetto)
+
+1. **Authentication → Sign-in method**: abilita **Google**.
+2. **Authentication → Settings → Authorized domains**: aggiungi `dexmilano.github.io` (o il dominio dove pubblichi l'app).
+3. **Firestore Database**: seleziona il database `game-shelf`, apri **Rules** e incolla il contenuto del file `firestore.rules` (tenuto solo in locale, non nel repository), sostituendo `LA_TUA_EMAIL@gmail.com` con la tua email Google. Premi **Publish**.
+4. Apri l'app, accedi con Google e conferma la copia dei dati dal vecchio archivio.
+5. A copia fatta puoi togliere dal file delle regole le sezioni `games` e `presets` del vecchio archivio.
