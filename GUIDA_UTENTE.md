@@ -9,6 +9,7 @@ BoardGame Shelf è la tua collezione di giochi da tavolo online. Si usa da brows
 ### Intestazione
 | Elemento | A cosa serve |
 |---|---|
+| **Cerchio account** | A sinistra dell'icona dell'app: foto (o iniziale) dell'utente, apre il menu Account. |
 | **BoardGame Shelf (N)** | Titolo e numero totale di giochi in collezione. Su telefono in verticale compare come "BG Shelf". |
 | **Pallino Firebase** | Stato del collegamento al database: giallo = connessione in corso, verde = attivo, rosso = offline (sotto compare un messaggio che spiega la causa). |
 | **⛶ (schermo intero)** | Mette l'app a tutto schermo per avere più spazio. |
@@ -24,20 +25,12 @@ Lo schermo basso mostra più informazioni insieme: le card si dispongono con la 
 
 ---
 
-## 2. Le due viste: Card e Lista
+## 2. Le tre viste: Card, Lista e Scaffale
 
-Con i pulsanti **Card / Lista** sopra l'elenco cambi la visualizzazione. La scelta viene ricordata dal browser.
+Con i pulsanti **Card / Lista / Scaffale** sopra l'elenco cambi la visualizzazione. La scelta viene ricordata dal browser. Il titolo della finestra del browser è "BoardGame Shelf - ...".
 
-### Vista Card
-- **Copertina** con in alto i badge (stato, lingua, icone dei flag) e la stella dei preferiti.
-- Sopra il titolo compare la **famiglia/serie** (in verde).
-- In basso a destra sulla copertina: il badge **Da vendere** (se attivo) e il **Ripiano**.
-- **Riquadro info**: giocatori (con il numero ideale tra parentesi), durata, peso, voto BGG e, a destra, l'icona arancione **BGG** che apre la pagina del gioco su BoardGameGeek in una nuova scheda.
-- In fondo: numero di partite, **Voto** (media dei voti delle tue partite), **+ Partita** e **Modifica**.
-- Toccando la card si apre la scheda di modifica.
-
-### Vista Lista
-Una riga per gioco: miniatura, titolo con la **famiglia** accanto, badge, giocatori, durata, peso, **Voto BGG con icona BGG** accanto, ripiano, **Voto** (con tra parentesi il numero di partite), stella, **+ Partita** e matita per modificare. Il badge "Da vendere" non compare in lista.
+### Vista Scaffale
+Mostra i giochi **filtrati** come su una libreria: una riga per ogni **ripiano** (dall'8 in alto all'1 in basso). Ogni gioco è un "dorso" stretto con il **titolo in verticale**, la stella dei preferiti, il voto BGG con link a BGG, il numero di giocatori e la durata. Se un ripiano contiene molti giochi, la riga **scorre orizzontalmente** (con il dito o la rotellina/trackpad). Toccando un dorso si apre la solita scheda di modifica. I giochi **senza ripiano** non compaiono.
 
 ---
 
@@ -218,8 +211,7 @@ Consigli: il modo più semplice è partire da un **export** o dal **modello vuot
 
 All'apertura l'app chiede di **accedere con Google**. Ogni utente ha la sua collezione, i suoi preset e i suoi link condivisi: nessuno vede i dati degli altri.
 
-- **Account**: tocca il cerchio con la tua foto (o l'iniziale) nell'intestazione. Trovi nome ed email, **Importa dati dal vecchio archivio** ed **Esci**.
-- **Primo accesso**: se nel vecchio archivio condiviso (prima del login) ci sono giochi e preset, l'app propone di **copiarli nel tuo account**. L'operazione si può ripetere dal menu Account e non duplica nulla.
+- **Account**: tocca il cerchio con la tua foto (o l'iniziale) nell'intestazione. Trovi nome ed email ed **Esci**.
 - **Sessione**: il browser ricorda l'accesso; con **Esci** torni alla schermata di login.
 
 ---
@@ -245,5 +237,4 @@ Chi apre il link vede la lista (con cerca per titolo e scelta Card/Lista) senza 
 1. **Authentication → Sign-in method**: abilita **Google**.
 2. **Authentication → Settings → Authorized domains**: aggiungi `dexmilano.github.io` (o il dominio dove pubblichi l'app).
 3. **Firestore Database**: seleziona il database `game-shelf`, apri **Rules** e incolla il contenuto del file `firestore.rules` (tenuto solo in locale, non nel repository), sostituendo `LA_TUA_EMAIL@gmail.com` con la tua email Google. Premi **Publish**.
-4. Apri l'app, accedi con Google e conferma la copia dei dati dal vecchio archivio.
-5. A copia fatta puoi togliere dal file delle regole le sezioni `games` e `presets` del vecchio archivio.
+4. Apri l'app e accedi con Google.
