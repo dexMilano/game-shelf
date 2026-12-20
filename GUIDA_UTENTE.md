@@ -20,7 +20,7 @@ GameNook è la tua collezione di giochi da tavolo online. Si usa da browser, su 
 **Filtri**, il pulsante centrale con l'icona dell'app (**gioco a caso**) e **+ Aggiungi**. I preset si trovano dentro i Filtri.
 
 ### Barra dei risultati
-Mostra **Giochi filtrati (numero)**, il pulsante **Condividi** (icona) e le tre viste **Card / Lista / Scaffale** (icone).
+Resta fissa in alto mentre scorri la lista. Mostra **Giochi filtrati (numero)**, l'icona **Ordina** (⇅: voto BGG, voto mio, più giocato, più leggero, più complesso, più breve, titolo A-Z; la scelta viene ricordata), il pulsante **Condividi** (icona) e le tre viste **Card / Lista / Scaffale** (icone).
 
 ### CSV
 L'esportazione/importazione CSV è nel menu **Account** (cerchio in alto a sinistra) → **Esporta / Importa CSV**.
@@ -140,9 +140,8 @@ Sono nel pannello a sinistra (PC) o si aprono con **Filtri** (telefono). Il cont
 | **Proprietà** | Tutti, Solo miei, Amico, Prestati, Wishlist, Venduti. |
 | **Giocatori al tavolo** | Mostra i giochi adatti a quel numero. |
 | **Durata max** | Cursore: sposta a destra per togliere il limite. |
-| **Complessità BGG** | Leggero (1.0–2.0), Medio (2.1–3.2), Cinghiale (3.3–5.0). |
+| **Complessità BGG** | Leggero (1.0–2.0), Medio (2.1–3.2), Complesso (3.3–5.0). Il pulsante **Includi anche i livelli inferiori** estende il filtro verso il basso (es. Medio + inferiori = fino a 3.2). |
 | **Tema** e **Serie** | Elenchi creati dai dati dei tuoi giochi. |
-| **Ordina per** | Voto ufficiale BGG (predefinito), media voto del tuo gruppo, partite giocate, più leggero, più complesso, più breve, titolo A-Z. |
 
 **🎯 Da giocare** mostra i giochi che **non hanno nessuna partita registrata**: ideale per scegliere cosa provare.
 
@@ -153,11 +152,12 @@ Sono nel pannello a sinistra (PC) o si aprono con **Filtri** (telefono). Il cont
 Un preset è un insieme di filtri salvato con un nome (es. "Serata 4 persone", "Filler veloce"). Viene salvato su Firebase, quindi lo ritrovi su ogni dispositivo.
 
 - **Salvare**: imposta i filtri, premi **Salva filtri in preset** (sotto la scelta dei preset nel pannello Filtri; su PC anche il pulsante **Preset** in alto), scrivi il nome e conferma. Il nuovo preset resta selezionato.
-- **Applicare**: scegli il preset dal menu nel pannello filtri (resta mostrato come selezionato finché non premi **Reset** o ne scegli un altro) oppure premi **Applica** nella finestra Preset.
+- **Applicare**: scegli il preset dal menu nel pannello filtri (resta mostrato come selezionato finché non premi **Reset** o ne scegli un altro) oppure premi **Applica** nella finestra Preset (**Applica** imposta i filtri del preset, come la scelta dal menu).
+- **Sovrascrivere**: dopo aver modificato i filtri di un preset, premi **Aggiorna preset "nome"** nel pannello Filtri, oppure l'icona 💾 accanto al preset nella finestra Preset.
 - **Rinominare**: nella finestra Preset tocca la matita ✎, scrivi il nuovo nome e premi **Salva**.
 - **Eliminare**: il cestino 🗑 accanto al preset.
 
-Il preset memorizza giocatori, durata, complessità, proprietà, i flag attivi (preferiti, da vendere, collaborativo, serious, da giocare, home made), tema, serie e ordinamento.
+Il preset memorizza giocatori, durata, complessità, proprietà, i flag attivi (preferiti, da vendere, collaborativo, serious, da giocare, home made), tema, serie e l'opzione "livelli inferiori". L'ordinamento non fa parte dei preset.
 
 ---
 
