@@ -152,9 +152,10 @@ Sono nel pannello a sinistra (PC) o si aprono con **Filtri** (telefono). Il cont
 
 Un preset è un insieme di filtri salvato con un nome (es. "Serata 4 persone", "Filler veloce"). Viene salvato su Firebase, quindi lo ritrovi su ogni dispositivo.
 
-- **Salvare**: imposta i filtri, premi **Salva Filtri Correnti** (o **Preset**), scrivi il nome e conferma.
-- **Applicare**: scegli il preset dal menu nel pannello filtri oppure premi **Applica** nella finestra Preset.
-- **Eliminare**: la **×** accanto al preset.
+- **Salvare**: imposta i filtri, premi **Salva filtri in preset** (sotto la scelta dei preset nel pannello Filtri; su PC anche il pulsante **Preset** in alto), scrivi il nome e conferma. Il nuovo preset resta selezionato.
+- **Applicare**: scegli il preset dal menu nel pannello filtri (resta mostrato come selezionato finché non premi **Reset** o ne scegli un altro) oppure premi **Applica** nella finestra Preset.
+- **Rinominare**: nella finestra Preset tocca la matita ✎, scrivi il nuovo nome e premi **Salva**.
+- **Eliminare**: il cestino 🗑 accanto al preset.
 
 Il preset memorizza giocatori, durata, complessità, proprietà, i flag attivi (preferiti, da vendere, collaborativo, serious, da giocare, home made), tema, serie e ordinamento.
 
