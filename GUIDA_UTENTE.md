@@ -13,14 +13,13 @@ GameNook è la tua collezione di giochi da tavolo online. Si usa da browser, su 
 | **GameNook (N)** | Titolo e numero totale di giochi in collezione.  |
 | **Pallino Firebase** | Stato del collegamento al database: giallo = connessione in corso, verde = attivo, rosso = offline (sotto compare un messaggio che spiega la causa). |
 | **⛶ (schermo intero)** | Mette l'app a tutto schermo. Su iPhone Safari non lo permette: installa l'app come descritto nel capitolo 15. |
-| **Preset** | Gestisce i filtri salvati (su PC nell'intestazione; su telefono dentro il pannello **Filtri**, voce "Salva / gestisci preset"). |
 | **+ Nuovo** | Aggiunge un gioco (su telefono: "+ Aggiungi" nella barra in basso). |
 
-### Barra in basso (solo telefono)
-**Filtri**, il pulsante centrale con l'icona dell'app (**gioco a caso**) e **+ Aggiungi**. I preset si trovano dentro i Filtri.
+### Telefono: pulsanti principali
+In alto, accanto al nome, c'è il pulsante verde **+** per aggiungere un gioco. In basso a destra c'è il pulsante flottante con l'icona dell'app: **pesca un gioco a caso** tra quelli filtrati. I filtri si aprono toccando **▼ filtrati (N)** nella barra dei risultati.
 
 ### Barra dei risultati
-Resta fissa in alto mentre scorri la lista. Mostra **Giochi filtrati (numero)**, l'icona **Ordina** (⇅: voto BGG, voto mio, più giocato, più leggero, più complesso, più breve, titolo A-Z; la scelta viene ricordata), il pulsante **Condividi** (icona) e le tre viste **Card / Lista / Scaffale** (icone).
+Resta fissa in alto mentre scorri la lista. Mostra **Giochi filtrati (numero)** con l'icona filtro (toccala per aprire i filtri), l'icona **Ordina** (⇅: voto BGG, voto mio, più giocato, più leggero, più complesso, più breve, titolo A-Z; la scelta viene ricordata), il pulsante **Condividi** (icona) e le tre viste **Card / Lista / Scaffale** (icone).
 
 ### CSV
 L'esportazione/importazione CSV è nel menu **Account** (cerchio in alto a sinistra) → **Esporta / Importa CSV**.
@@ -35,7 +34,16 @@ Lo schermo basso mostra più informazioni insieme: le card si dispongono con la 
 Con i pulsanti **Card / Lista / Scaffale** sopra l'elenco cambi la visualizzazione. La scelta viene ricordata dal browser. Il titolo della finestra del browser è "GameNook - ...".
 
 ### Vista Scaffale
-Mostra i giochi **filtrati** come su una libreria: una riga per ogni **ripiano** (dall'8 in alto all'1 in basso). Ogni gioco è un "dorso" stretto con il **titolo in verticale**, la stella dei preferiti, il voto BGG con link a BGG, il numero di giocatori e la durata. Se un ripiano contiene molti giochi, la riga **scorre orizzontalmente** (con il dito o la rotellina/trackpad). Toccando un dorso si apre la solita scheda di modifica. I giochi **senza ripiano** non compaiono.
+Mostra i giochi **filtrati** come su una libreria: una riga per ogni **ripiano**, nell'ordine che hai scelto (dall'alto verso il basso). Ogni gioco è un "dorso" stretto con il **titolo in verticale**, la stella dei preferiti, il voto BGG con link a BGG, il numero di giocatori e la durata. Se un ripiano contiene molti giochi, la riga **scorre orizzontalmente**. Toccando un dorso si apre la solita scheda di modifica. I giochi **senza ripiano** finiscono in fondo, nello spazio **Altrove** (sfondo viola tratteggiato), che compare solo se ce ne sono.
+
+### Il mio scaffale (ripiani personali)
+Ogni utente ha il suo scaffale. Da **Account → Gestisci scaffale**, dal pulsante **Gestisci scaffale** in cima alla vista Scaffale o dal link **gestisci** accanto al ripiano nella scheda del gioco puoi:
+- **rinominare** i ripiani (es. "Alto - famiglia");
+- **riordinarli** con le frecce ▲▼ (il primo è in alto);
+- **aggiungerne** fino a un massimo di **10**;
+- **eliminarli**: i giochi del ripiano eliminato non si perdono, finiscono in "Altrove".
+
+Al primo accesso di un nuovo utente la finestra si apre da sola con 2 ripiani già pronti ("Ripiano 1" e "Ripiano 2"). Chi usava già i ripiani 1–8 li ritrova identici (nomi "Ripiano 1" … "Ripiano 8"). Per togliere il ripiano a un singolo gioco scegli **Non indicato** nella sua scheda.
 
 ---
 
@@ -71,7 +79,7 @@ Premi **+ Nuovo** (o **+ Aggiungi**) per un gioco nuovo, oppure tocca un gioco e
 |---|---|
 | **Titolo** * | Il nome del gioco. |
 | **Stato / Proprietario** * | Vedi sezione 3. |
-| **Ripiano (8 alto – 1 basso)** | Dove si trova il gioco nello scaffale. L'elenco è in ordine inverso: 8 in alto, 1 in basso, come sullo scaffale reale. |
+| **Ripiano** | Dove si trova il gioco nello scaffale. L'elenco mostra i **tuoi ripiani** (dall'alto verso il basso); "Non indicato" lo manda in "Altrove". Il link **gestisci** apre la finestra "Il mio scaffale". |
 | **Nome Amico** | Compare solo se lo stato è Amico. |
 | **Giocatori Min / Max** * | Intervallo di giocatori. |
 | **Ideale in** | Numero ideale di giocatori (es. `4` oppure `3-4`). Compare tra parentesi vicino ai giocatori. |
@@ -131,7 +139,7 @@ Nella scheda del gioco, sotto i flag, trovi **Partite: N | Voto: x/10** e il lin
 
 ## 7. Filtri
 
-Sono nel pannello a sinistra (PC) o si aprono con **Filtri** (telefono). Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
+Sono nel pannello a sinistra (PC) o si aprono toccando **filtrati (N)** (telefono); in alto ci sono **Reset**, **Mostra** e la **×** per chiudere. Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
 
 | Filtro | Cosa fa |
 |---|---|
@@ -140,24 +148,24 @@ Sono nel pannello a sinistra (PC) o si aprono con **Filtri** (telefono). Il cont
 | **Proprietà** | Tutti, Solo miei, Amico, Prestati, Wishlist, Venduti. |
 | **Giocatori al tavolo** | Mostra i giochi adatti a quel numero. |
 | **Durata max** | Cursore: sposta a destra per togliere il limite. |
-| **Complessità BGG** | Leggero (1.0–2.0), Medio (2.1–3.2), Complesso (3.3–5.0). Il pulsante **Includi anche i livelli inferiori** estende il filtro verso il basso (es. Medio + inferiori = fino a 3.2). |
+| **Complessità BGG** | Leggero (1.0–2.0), Medio (2.1–3.2), Complesso (3.3–5.0). Il pulsante **≤** a sinistra del menu estende il filtro anche ai livelli inferiori (es. Medio con ≤ acceso = fino a 3.2). |
 | **Tema** e **Serie** | Elenchi creati dai dati dei tuoi giochi. |
 
 **🎯 Da giocare** mostra i giochi che **non hanno nessuna partita registrata**: ideale per scegliere cosa provare.
 
 ---
 
-## 8. Preset dei filtri
+## 8. Viste dei filtri
 
-Un preset è un insieme di filtri salvato con un nome (es. "Serata 4 persone", "Filler veloce"). Viene salvato su Firebase, quindi lo ritrovi su ogni dispositivo.
+Una vista è un insieme di filtri salvato con un nome (es. "Serata 4 persone", "Filler veloce"). Viene salvato su Firebase, quindi lo ritrovi su ogni dispositivo.
 
-- **Salvare**: imposta i filtri, premi **Salva filtri in preset** (sotto la scelta dei preset nel pannello Filtri; su PC anche il pulsante **Preset** in alto), scrivi il nome e conferma. Il nuovo preset resta selezionato.
-- **Applicare**: scegli il preset dal menu nel pannello filtri (resta mostrato come selezionato finché non premi **Reset** o ne scegli un altro) oppure premi **Applica** nella finestra Preset (**Applica** imposta i filtri del preset, come la scelta dal menu).
-- **Sovrascrivere**: dopo aver modificato i filtri di un preset, premi **Aggiorna preset "nome"** nel pannello Filtri, oppure l'icona 💾 accanto al preset nella finestra Preset.
-- **Rinominare**: nella finestra Preset tocca la matita ✎, scrivi il nuovo nome e premi **Salva**.
-- **Eliminare**: il cestino 🗑 accanto al preset.
+- **Salvare**: imposta i filtri, premi **Salva filtri in Vista** (sotto la scelta delle viste nel pannello Filtri), scrivi il nome e conferma. La nuova vista resta selezionata.
+- **Applicare**: scegli la vista dal menu nel pannello filtri (resta mostrato come selezionato finché non premi **Reset** o ne scegli un altro) oppure premi **Applica** nella finestra delle viste (**Applica** imposta i filtri della vista, come la scelta dal menu).
+- **Sovrascrivere**: dopo aver modificato i filtri di una vista, premi l'icona 💾 accanto alla vista nella finestra delle viste.
+- **Rinominare**: nella finestra delle viste tocca la matita ✎, scrivi il nuovo nome e premi **Salva**.
+- **Eliminare**: il cestino 🗑 accanto alla vista.
 
-Il preset memorizza giocatori, durata, complessità, proprietà, i flag attivi (preferiti, da vendere, collaborativo, serious, da giocare, home made), tema, serie e l'opzione "livelli inferiori". L'ordinamento non fa parte dei preset.
+La vista memorizza giocatori, durata, complessità, proprietà, i flag attivi (preferiti, da vendere, collaborativo, serious, da giocare, home made), tema, serie e l'opzione "livelli inferiori". L'ordinamento non fa parte dele viste.
 
 ---
 
@@ -182,6 +190,8 @@ Separatore **virgola** `,`; i testi sono sempre tra virgolette `"`; i numeri son
 
 ### Colonne
 `titolo, proprieta, nome_amico, lingua, da_vendere, collaborativo, serious_game, home_made, id_bgg, voti_bgg, giocatori_min, giocatori_max, ideale, ripiano, durata_min, complessita, rating_bgg, temi, serie, url_immagine, posizione_immagine, note, preferito, partite`
+
+Nella colonna `ripiano` il file contiene il **nome del ripiano**; in importazione vale il nome (anche in minuscolo) oppure, per i vecchi file, il numero. Un ripiano non riconosciuto lascia il gioco senza ripiano.
 
 | Colonna | Valori |
 |---|---|
@@ -215,7 +225,7 @@ Consigli: il modo più semplice è partire da un **export** o dal **modello vuot
 
 ## 12. Accesso e liste personali
 
-All'apertura l'app chiede di **accedere con Google**. Ogni utente ha la sua collezione, i suoi preset e i suoi link condivisi: nessuno vede i dati degli altri.
+All'apertura l'app chiede di **accedere con Google**. Ogni utente ha la sua collezione, le sue viste e i suoi link condivisi: nessuno vede i dati degli altri.
 
 - **Account**: tocca il cerchio con la tua foto (o l'iniziale) nell'intestazione. Trovi nome ed email ed **Esci**.
 - **Sessione**: il browser ricorda l'accesso; con **Esci** torni alla schermata di login.
