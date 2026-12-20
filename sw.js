@@ -1,6 +1,6 @@
 // GameNook - service worker: permette di aprire l'app anche senza rete.
 // Cambia VERSION ad ogni rilascio per forzare l'aggiornamento della cache.
-const VERSION = 'gamenook-v1';
+const VERSION = 'gamenook-v2';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {

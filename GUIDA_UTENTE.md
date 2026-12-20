@@ -13,12 +13,17 @@ GameNook è la tua collezione di giochi da tavolo online. Si usa da browser, su 
 | **GameNook (N)** | Titolo e numero totale di giochi in collezione.  |
 | **Pallino Firebase** | Stato del collegamento al database: giallo = connessione in corso, verde = attivo, rosso = offline (sotto compare un messaggio che spiega la causa). |
 | **⛶ (schermo intero)** | Mette l'app a tutto schermo. Su iPhone Safari non lo permette: installa l'app come descritto nel capitolo 15. |
-| **CSV** | Esporta o importa la collezione. |
-| **Preset** | Gestisce i filtri salvati (su telefono è nella barra in basso). |
+| **Preset** | Gestisce i filtri salvati (su PC nell'intestazione; su telefono dentro il pannello **Filtri**, voce "Salva / gestisci preset"). |
 | **+ Nuovo** | Aggiunge un gioco (su telefono: "+ Aggiungi" nella barra in basso). |
 
 ### Barra in basso (solo telefono)
-**Filtri**, **Preset**, il pulsante tondo con il dado (**gioco a caso**) e **+ Aggiungi**.
+**Filtri**, il pulsante centrale con l'icona dell'app (**gioco a caso**) e **+ Aggiungi**. I preset si trovano dentro i Filtri.
+
+### Barra dei risultati
+Mostra **Giochi filtrati (numero)**, il pulsante **Condividi** (icona) e le tre viste **Card / Lista / Scaffale** (icone).
+
+### CSV
+L'esportazione/importazione CSV è nel menu **Account** (cerchio in alto a sinistra) → **Esporta / Importa CSV**.
 
 ### Telefono in orizzontale
 Lo schermo basso mostra più informazioni insieme: le card si dispongono con la copertina a sinistra e i dati a destra, e compare il pulsante **Filtri** accanto alla scelta della vista.
@@ -169,7 +174,7 @@ La finestra **"Potremmo giocare a..."** mostra: titolo con la stella se è prefe
 
 ## 10. Esportare e importare in CSV
 
-Dal pulsante **CSV** scarichi tutta la collezione (indipendentemente dai filtri) o importi un file. Il file si apre con Excel o con un foglio di calcolo.
+Da **Account → Esporta / Importa CSV** scarichi tutta la collezione (indipendentemente dai filtri) o importi un file. Il file si apre con Excel o con un foglio di calcolo.
 
 ### Formato
 Separatore **virgola** `,`; i testi sono sempre tra virgolette `"`; i numeri sono senza virgolette e con il **punto** decimale. In importazione sono accettati anche i file con `;` e con tabulazione.

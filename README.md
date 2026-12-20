@@ -2,7 +2,7 @@
 
 Webapp per gestire la propria collezione di giochi da tavolo: filtra, scegli e traccia le serate di gioco, con informazioni da BoardGameGeek (BGG).
 
-Pagina pubblicata su GitHub Pages: https://dexmilano.github.io/ (repository `game-shelf`).
+Pagina pubblicata su GitHub Pages: https://dexmilano.github.io/game-shelf/ (repository `game-shelf`).
 
 ## Funzioni principali
 
