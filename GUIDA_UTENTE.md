@@ -1,6 +1,6 @@
-# BoardGame Shelf – Guida utente
+# GameNook – Guida utente
 
-BoardGame Shelf è la tua collezione di giochi da tavolo online. Si usa da browser, su telefono e su PC, e i dati sono salvati su Firebase: quello che inserisci da un dispositivo lo ritrovi sugli altri.
+GameNook è la tua collezione di giochi da tavolo online. Si usa da browser, su telefono e su PC, e i dati sono salvati su Firebase: quello che inserisci da un dispositivo lo ritrovi sugli altri.
 
 ---
 
@@ -10,9 +10,9 @@ BoardGame Shelf è la tua collezione di giochi da tavolo online. Si usa da brows
 | Elemento | A cosa serve |
 |---|---|
 | **Cerchio account** | A sinistra dell'icona dell'app: foto (o iniziale) dell'utente, apre il menu Account. |
-| **BoardGame Shelf (N)** | Titolo e numero totale di giochi in collezione. Su telefono in verticale compare come "BG Shelf". |
+| **GameNook (N)** | Titolo e numero totale di giochi in collezione.  |
 | **Pallino Firebase** | Stato del collegamento al database: giallo = connessione in corso, verde = attivo, rosso = offline (sotto compare un messaggio che spiega la causa). |
-| **⛶ (schermo intero)** | Mette l'app a tutto schermo per avere più spazio. |
+| **⛶ (schermo intero)** | Mette l'app a tutto schermo. Su iPhone Safari non lo permette: installa l'app come descritto nel capitolo 15. |
 | **CSV** | Esporta o importa la collezione. |
 | **Preset** | Gestisce i filtri salvati (su telefono è nella barra in basso). |
 | **+ Nuovo** | Aggiunge un gioco (su telefono: "+ Aggiungi" nella barra in basso). |
@@ -27,7 +27,7 @@ Lo schermo basso mostra più informazioni insieme: le card si dispongono con la 
 
 ## 2. Le tre viste: Card, Lista e Scaffale
 
-Con i pulsanti **Card / Lista / Scaffale** sopra l'elenco cambi la visualizzazione. La scelta viene ricordata dal browser. Il titolo della finestra del browser è "BoardGame Shelf - ...".
+Con i pulsanti **Card / Lista / Scaffale** sopra l'elenco cambi la visualizzazione. La scelta viene ricordata dal browser. Il titolo della finestra del browser è "GameNook - ...".
 
 ### Vista Scaffale
 Mostra i giochi **filtrati** come su una libreria: una riga per ogni **ripiano** (dall'8 in alto all'1 in basso). Ogni gioco è un "dorso" stretto con il **titolo in verticale**, la stella dei preferiti, il voto BGG con link a BGG, il numero di giocatori e la durata. Se un ripiano contiene molti giochi, la riga **scorre orizzontalmente** (con il dito o la rotellina/trackpad). Toccando un dorso si apre la solita scheda di modifica. I giochi **senza ripiano** non compaiono.
@@ -238,3 +238,19 @@ Chi apre il link vede la lista (con cerca per titolo e scelta Card/Lista) senza 
 2. **Authentication → Settings → Authorized domains**: aggiungi `dexmilano.github.io` (o il dominio dove pubblichi l'app).
 3. **Firestore Database**: seleziona il database `game-shelf`, apri **Rules** e incolla il contenuto del file `firestore.rules` (tenuto solo in locale, non nel repository), sostituendo `LA_TUA_EMAIL@gmail.com` con la tua email Google. Premi **Publish**.
 4. Apri l'app e accedi con Google.
+
+---
+
+## 15. Installare l'app su iPhone, Android e PC (senza aprire il browser)
+
+GameNook si può installare come una vera app: compare l'icona sulla schermata Home, si apre **a tutto schermo senza barra del browser** e si avvia anche **senza rete** (i dati già caricati restano disponibili; le modifiche fatte offline vengono sincronizzate al ritorno della connessione).
+
+- **iPhone / iPad (Safari)**: apri l'indirizzo dell'app, tocca **Condividi** (quadrato con la freccia), poi **Aggiungi alla schermata Home** e **Aggiungi**. Da quel momento apri GameNook dall'icona.
+- **Android (Chrome)**: menu ⋮ → **Installa app** (o **Aggiungi a schermata Home**).
+- **PC (Chrome/Edge)**: icona di installazione nella barra degli indirizzi, oppure menu → **Installa GameNook**.
+
+Note:
+- Serve aprire l'app online **almeno una volta** dopo l'installazione perché venga salvata sul dispositivo.
+- Gli aggiornamenti dell'app arrivano da soli alla prima apertura con rete.
+- Il primo accesso con Google richiede la connessione; poi la sessione viene ricordata.
+- Le pagine condivise in sola lettura e il recupero di dati da BGG richiedono sempre la rete.
