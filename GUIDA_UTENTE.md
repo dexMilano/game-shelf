@@ -53,8 +53,8 @@ Al primo accesso di un nuovo utente la finestra si apre da sola con 2 ripiani gi
 | Stato | Significato |
 |---|---|
 | **Mio** | Lo possiedi. |
-| **Amico** | È di un amico: compare il campo "Nome Amico". |
-| **Prestato** | L'hai prestato a qualcuno. Quando lo selezioni l'app ti ricorda di scrivere nelle **Note** a chi l'hai prestato e quando. |
+| **Amico** | È di un amico: devi indicare il nome (obbligatorio); in lista e card compare solo il nome. |
+| **Prestato** | L'hai prestato a qualcuno. Devi indicare a chi (obbligatorio): compare come "Prestato: nome". |
 | **Wishlist** | Da acquistare. |
 | **Venduto** | Non lo hai più. |
 
@@ -80,7 +80,7 @@ Premi **+ Nuovo** (o **+ Aggiungi**) per un gioco nuovo, oppure tocca un gioco e
 | **Titolo** * | Il nome del gioco. |
 | **Stato / Proprietario** * | Vedi sezione 3. |
 | **Ripiano** | Dove si trova il gioco nello scaffale. L'elenco mostra i **tuoi ripiani** (dall'alto verso il basso); "Non indicato" lo manda in "Altrove". Il link **gestisci** apre la finestra "Il mio scaffale". |
-| **Nome Amico** | Compare solo se lo stato è Amico. |
+| **Nome Amico / Prestato a** | Compare se lo stato è Amico o Prestato ed è obbligatorio. |
 | **Giocatori Min / Max** * | Intervallo di giocatori. |
 | **Ideale in** | Numero ideale di giocatori (es. `4` oppure `3-4`). Compare tra parentesi vicino ai giocatori. |
 | **Durata (minuti)**, **Complessità (1-5)**, **Rating BGG** | Dati del gioco. |
@@ -139,7 +139,7 @@ Nella scheda del gioco, sotto i flag, trovi **Partite: N | Voto: x/10** e il lin
 
 ## 7. Filtri
 
-Sono nel pannello a sinistra (PC) o si aprono toccando **filtrati (N)** (telefono); in alto ci sono **Reset**, **Mostra** e la **×** per chiudere. Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
+Sono nel pannello a sinistra (PC) o si aprono toccando **filtrati (N)** (telefono); in alto ci sono **Reset**, **Filtra** e la **×** per chiudere. Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
 
 | Filtro | Cosa fa |
 |---|---|
@@ -171,7 +171,7 @@ La vista memorizza giocatori, durata, complessità, proprietà, i flag attivi (p
 
 ## 9. Gioco a caso
 
-Il pulsante **Pesca un Gioco a Caso** (o il dado nella barra in basso) sceglie un gioco **tra quelli del filtro corrente**: sei tu a decidere i filtri giusti (per esempio "Solo miei" e 4 giocatori). Con "Tutti i giochi" possono uscire anche giochi di amici, in wishlist o venduti.
+Il pulsante **dado** (nella barra dei risultati su PC, flottante in basso su telefono) sceglie un gioco **tra quelli del filtro corrente**: sei tu a decidere i filtri giusti (per esempio "Solo miei" e 4 giocatori). Con "Tutti i giochi" possono uscire anche giochi di amici, in wishlist o venduti.
 
 La finestra **"Potremmo giocare a..."** mostra: titolo con la stella se è preferito, copertina, badge, famiglia, temi, giocatori, durata, peso, voto BGG, ripiano e il link **BGG**.
 
