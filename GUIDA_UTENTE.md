@@ -139,11 +139,12 @@ Nella scheda del gioco, sotto i flag, trovi **Partite: N | Voto: x/10** e il lin
 
 ## 7. Filtri
 
-Sono nel pannello a sinistra (PC) o si aprono toccando **filtrati (N)** (telefono); in alto ci sono **Reset**, **Filtra** e la **×** per chiudere. Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
+**Cerca per titolo**: il campo di ricerca è sempre in homepage, nella barra sotto le icone delle viste (Card, Lista, Scaffale). La lista si restringe mentre scrivi; la **×** accanto lo svuota. Non fa parte delle viste salvate.
+
+Gli altri filtri sono nel pannello a sinistra (PC) o si aprono toccando **filtrati (N)** (telefono); in alto ci sono **Reset**, **Filtra** e la **×** per chiudere. Il contatore "Giochi trovati" mostra quanti giochi corrispondono. **Reset** azzera tutto. Su telefono premi **Mostra risultati** per chiudere il pannello.
 
 | Filtro | Cosa fa |
 |---|---|
-| **Cerca titolo** | Cerca mentre scrivi. |
 | **Mostra solo** | Pulsanti on/off: **★ Preferiti**, **Da vendere**, **👥 Collaborativi**, **💼 Serious game**, **🎯 Da giocare**, **🖨️ Home made**. Se non ne attivi nessuno vedi tutti i giochi. |
 | **Proprietà** | Tutti, Solo miei, Amico, Prestati, Wishlist, Venduti. |
 | **Giocatori al tavolo** | Mostra i giochi adatti a quel numero. |
